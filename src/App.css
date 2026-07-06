@@ -1,0 +1,115 @@
+/* App.css */
+body {
+  margin: 0;
+  background-color: #f4f4f9;
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+}
+
+.title {
+  color: #1a1a1a;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+/* --- NEW SEARCH BAR STYLES --- */
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 3rem;
+  gap: 15px;
+}
+
+.search-input {
+  padding: 1rem 1.5rem;
+  font-size: 1.1rem;
+  border-radius: 30px;
+  border: 1px solid #d1d5db;
+  width: 60%;
+  max-width: 400px;
+  outline: none;
+  font-family: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.search-input:focus {
+  border-color: #1a1a1a;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.search-button {
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 30px;
+  border: none;
+  background-color: #1a1a1a;
+  color: white;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background-color 0.2s, transform 0.1s;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.search-button:hover {
+  background-color: #333;
+}
+
+.search-button:active {
+  transform: scale(0.95);
+}
+/* --------------------------- */
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 1rem;
+}
+
+.movie-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.movie-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.movie-image {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.movie-title {
+  font-size: 1.25rem;
+  margin: 0 0 0.5rem 0;
+  color: #222;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.movie-year, .movie-type {
+  color: #666;
+  margin: 0.25rem 0;
+  font-size: 0.95rem;
+  text-transform: capitalize;
+}
